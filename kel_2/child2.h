@@ -9,11 +9,15 @@ using namespace std;
 
 typedef struct elm_child2 *adr_child2;
 
-struct elm_child2{
+struct elm_child2 {
     info_child2 info;
+    adr_child2 next;
+    adr_child2 prev;
 };
 
 struct List_child2 {
+    adr_child2 first;
+    adr_child2 last;
 };
 
 void create_list_child2(List_child2 &L);
