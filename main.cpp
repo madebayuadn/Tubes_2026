@@ -23,7 +23,8 @@ List_child1 L_c1;
 
 List_parent2 L_p2;
 List_child2 L_c2;
-List_rel2 L_r2;
+
+
 
 List_parent3 L_p3;
 
@@ -55,7 +56,7 @@ void main_menu(){
             break;
         case 2:
             cout << ">> Membuka Modul Kelompok 2\n";
-            menu_2(L_p2, L_c2, L_r2);
+            menu_2(L_p2);
             break;
         case 3:
             cout << ">> Membuka Modul Kelompok 3\n";
