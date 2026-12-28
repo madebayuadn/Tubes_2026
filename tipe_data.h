@@ -12,12 +12,17 @@ struct info_child1{
     string id;
 };
 
-struct info_parent2{
+struct info_parent2 {
     string id;
+    string tipePesawat;
+    int kapasitas;
 };
 
-struct info_child2{
+struct info_child2 {
     string id;
+    string namaKru;
+    string jabatan;
+    string kodeFlight;
 };
 
 struct info_parent3{
